@@ -1,0 +1,98 @@
+/*Index*/
+/* unvisited link */
+a:link {
+  color: midnightblue;
+  text-decoration: none;
+}
+
+/* visited link */
+a:visited {
+  color: midnightblue;
+  text-decoration: none;
+}
+
+/* mouse over link */
+a:hover {
+  color: pink;
+  text-decoration: none;
+}
+
+/* selected link */
+a:active {
+  color: pink;
+  text-decoration: underline;
+}
+/*Targets name header*/
+h1,
+h2 {
+  color: #191970;
+}
+
+/*Targets background of page*/
+body {
+  background-color: seashell;
+}
+
+/*Targets site photo*/
+div.myPic {
+  position: relative;
+  display: inline;
+}
+
+/*Targets menu div*/
+div.myList {
+  position: fixed;
+  display: inline;
+  top: 0px;
+  left: 45px;
+}
+
+/*Targets menu ULs*/
+ul {
+  display: inline;
+  list-style-type: none;
+  color: midnightblue;
+  text-indent: 1in;
+}
+
+img {
+  display: inline;
+}
+
+/*Writing*/
+h2 {
+  text-align: center;
+}
+
+.pieces {
+  list-style-type: none;
+  margin: auto;
+}
+
+/*Music*/
+h3 {
+  text-align: right;
+  margin-right: .5in;
+  color: midnightblue
+}
+
+h3 {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+}
+
+
+
+/*About*/
+p {
+  max-width: 350px;
+  display: block;
+  position: sticky position: -webkit-sticky margin-top: 1em;
+  margin-bottom: 1em;
+  /*margin-left: 685px;
+    margin-right: 685px;*/
+  color: black;
+  font-family: sans-serif, Arial, Helvetica;
+  font-variant: small-caps;
+}
