@@ -22,6 +22,7 @@ a:active {
   color: pink;
   text-decoration: underline;
 }
+
 /*Targets name header*/
 h1,
 h2 {
@@ -48,7 +49,7 @@ div.myList {
 }
 
 /*Targets menu ULs*/
-ul {
+ul.menu {
   display: inline;
   list-style-type: none;
   color: midnightblue;
@@ -64,9 +65,14 @@ h2 {
   text-align: center;
 }
 
-.pieces {
+.writingList {
+  display: flex;
+  justify-content: center;
+}
+
+ul.pieces {
   list-style-type: none;
-  margin: auto;
+  text-align: left;
 }
 
 /*Music*/
@@ -82,17 +88,26 @@ h3 {
   color: black;
 }
 
+#playlist {
+  list-style-type: none;
+}
 
-
+/*
 /*About*/
-p {
+.aboutMe {
+  max-width: 350px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  text-align: left;
+  color: midnightblue;
+}
+/*p {
   max-width: 350px;
   display: block;
   position: sticky position: -webkit-sticky margin-top: 1em;
   margin-bottom: 1em;
-  /*margin-left: 685px;
-    margin-right: 685px;*/
+  margin-left: 685px;
+  margin-right: 685px;
   color: black;
   font-family: sans-serif, Arial, Helvetica;
   font-variant: small-caps;
-}
+}*/
