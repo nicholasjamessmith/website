@@ -6,7 +6,27 @@
 <head>
   <title>Music - Nicholas James Smith</title>
   <link rel="stylesheet" href="styles.css">
-  <!--<script src="app.js"></script>-->
+  <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+    crossorigin="anonymous">
+    </script>
+  <style>
+    #playlist {
+      list-style: none;
+    }
+
+    #playlist li a {
+      color: midnightblue;
+      text-decoration: none;
+    }
+
+    #playlist .current-song a {
+      color: firebrick;
+    }
+
+    /*.audioPlayer {
+    background-color:midnightblue;
+    }*/
+  </style>
 </head>
 
 <body>
@@ -28,11 +48,7 @@
 
     <!--Start playlist feature-->
     <!--Create audio player element-->
-    <div class="audioPlayerWrap">
-      <audio src="" controls id="audioPlayer">
-        Sorry, your browser doesn't support html5!
-      </audio>
-    </div>
+
     <!--Create unordered list with id of "playlist"-->
     <div class="playlistWrap">
       <ul id="playlist">
@@ -52,5 +68,38 @@
       </ul>
     </div>
 
+    <div class="audioPlayerWrap">
+      <audio src="" controls id="audioPlayer">
+        Sorry, your browser doesn't support html5!
+      </audio>
+    </div>
+
+    <script>
+      audioPlayer();
+      function audioPlayer() {
+        var currentSong = 0;
+        $("#audioPlayer")[0].src = $("#playlist li a")
+        [0];
+        //$("#audioPlayer")[0].play();
+        $("#playlist li a").click(function (e) {
+          e.preventDefault();
+          $("#audioPlayer")[0].src = this;
+          $("#audioPlayer")[0].play();
+          $("#playlist li").removeClass("current-song");
+          currentSong = $(this).parent().index();
+          $(this).parent().addClass("current-song");
+        });
+
+        $("#audioPlayer")[0].addEventListener("ended", function () {
+          currentSong++;
+          if (currentSong == $("#playlist li a").length)
+            currentSong = 0;
+          $("#playlist li").removeClass("current-song");
+          $("#playlist li:eq(" + currentSong + ")").addClass("current-song");
+          $("#audioPlayer")[0].src = $("#playlist li a")[currentSong].href;
+          $("#audioPlayer")[0].play();
+        });
+      }
     </script>
+    <!--</script>-->
 </body>
