@@ -4,13 +4,10 @@
 <meta charset="utf-8">
 
 <head>
-  <title>Music - Nicholas James Smith</title>
+  <title>Music2 - Nicholas James Smith</title>
   <link rel="stylesheet" href="styles.css">
-  <script src="https://code.jquery.com/jquery-3.7.1.js" integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
-    crossorigin="anonymous">
-    </script>
   <style>
-    #playlist {
+    /*#playlist {
       list-style: none;
     }
 
@@ -22,10 +19,6 @@
 
     #playlist .current-song a {
       color: firebrick;
-    }
-
-    /*.audioPlayer {
-    background-color:midnightblue;
     }*/
   </style>
 </head>
@@ -33,8 +26,6 @@
 <body>
   <center>
     <h1>Discography</h1>
-    <img src="assets/images/iheartbreakny_copy.png" alt="I Heartbreak New York" width=300 height=300>
-    <h2>I Heartbreak New York</h2>
 
     <div class="myList">
       <h2>
@@ -47,61 +38,53 @@
       </h2>
     </div>
 
+    <div class="player-controls">
+      <audio id="audioPlayer" controls></audio>
+    </div>
+
     <!--Start playlist feature-->
     <!--Create audio player element-->
     <!--Create unordered list with id of "playlist"-->
-    <div class="playlistWrap">
-      <ul id="playlist">
-        <li class="current-song"><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/in_your_car_master.wav">1. In
-            Your Car</a></li>
-        <li><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/i_cant_hide_master.wav">2. I
-            Can't Hide</a></li>
-        <li><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/all_ive_got_master.wav">3. All
-            I've Got</a></li>
-        <li><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/free_from_harm_master.wav">5. Free From Harm</a>
-        </li>
-        <li><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/between_us_master.wav">6. Between Us</a></li>
-        <li><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/home_master.wav">7. Home</a></li>
-        <li><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/cove_hollow_road_master.wav">8. Cove Hollow
-            Road</a></li>
-        <li><a href="assets/audio/iheartbreaknewyork/wav_masters_copy/privacy_of_romance_master.wav">9. The Privacy of
-            Romance</a>
-        </li>
-      </ul>
+
+    <div class="albums-section">
+
+      <div class="album" data-album-id="iHeartbreakNewYork">
+        <img class="album-art" src="assets/images/iheartbreakny_copy.png" alt="I Heartbreak New York" width=300
+          height=300>
+        <h2>I Heartbreak New York</h2>
+        <!--<div class="playlistWrap">-->
+        <ul class="playlist">
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/in_your_car_master.wav">1. In Your Car</li>
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/i_cant_hide_master.wav">2. I Can't Hide</li>
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/all_ive_got_master.wav">3. All I've Got</li>
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/free_from_harm_master.wav">5. Free From Harm
+          </li>
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/between_us_master.wav">6. Between Us</li>
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/home_master.wav">7. Home</a></li>
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/cove_hollow_road_master.wav">8. Cove Hollow
+            Road</li>
+          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/privacy_of_romance_master.wav">9. The Privacy
+            of Romance
+          </li>
+        </ul>
+      </div>
+
+      <div class="album" data-album-id="theColorsOnMySkin">
+        <img src="assets/images/colorsonmyskinart.png" alt="I Heartbreak New York" width=300 height=300>
+        <h2>The Colors On My Skin</h2>
+        <ul class="playlist">
+          <li data-src="assets/audio/thecolorsonmyskin/TheColorsOnMySkin.wav">1. The Colors On My Skin</a></li>
+          <li data-src="assets/audio/thecolorsonmyskin/AnotherSimpleLoveSong.wav">2. Another Simple Love Song</a></li>
+          <li data-src="assets/audio/thecolorsonmyskin/TimePassesBy.wav">3. Time Passes By</a></li>
+          <li data-src="assets/audio/thecolorsonmyskin/ComeOnBirgette.wav">4. Come On Birgette</li>
+          <li data-src="assets/audio/thecolorsonmyskin/LastChristmasWish.wav">5. Last Christmas Wish</li>
+          <li data-src="assets/audio/thecolorsonmyskin/WhoHasMyHeart.wav">6. Who Has My Heart?</li>
+          </li>
+        </ul>
+      </div>
+
     </div>
+    <script src="audio-player.js"></script>
 
-    <div class="audioPlayerWrap">
-      <audio src="" controls id="audioPlayer">
-        Sorry, your browser doesn't support html5!
-      </audio>
-    </div>
-
-    <script>
-      audioPlayer();
-      function audioPlayer() {
-        var currentSong = 0;
-        $("#audioPlayer")[0].src = $("#playlist li a")
-        [0];
-        //$("#audioPlayer")[0].play();
-        $("#playlist li a").click(function (e) {
-          e.preventDefault();
-          $("#audioPlayer")[0].src = this;
-          $("#audioPlayer")[0].play();
-          $("#playlist li").removeClass("current-song");
-          currentSong = $(this).parent().index();
-          $(this).parent().addClass("current-song");
-        });
-
-        $("#audioPlayer")[0].addEventListener("ended", function () {
-          currentSong++;
-          if (currentSong == $("#playlist li a").length)
-            currentSong = 0;
-          $("#playlist li").removeClass("current-song");
-          $("#playlist li:eq(" + currentSong + ")").addClass("current-song");
-          $("#audioPlayer")[0].src = $("#playlist li a")[currentSong].href;
-          $("#audioPlayer")[0].play();
-        });
-      }
-    </script>
-    <!--</script>-->
+  </center>
 </body>
