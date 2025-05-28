@@ -27,6 +27,7 @@ a:active {
 h1,
 h2 {
   color: #191970;
+  text-align: center;
 }
 
 /*Targets background of page*/
@@ -126,62 +127,41 @@ h2 {
   text-align: center;
 }
 
-.writingList {
+/*MUSIC*/
+.audioPlayerWrap {
+  position: fixed;
+  bottom: 0;
+  width: 300px;
+  /* Set the desired fixed width */
+  left: 0;
+  /* Pin to the left edge */
+  right: 0;
+  /* Pin to the right edge */
+  margin: auto;
+  /* This automatically distributes equal margin on left/right */
+  z-index: 1000;
   display: flex;
+  /* Keep flex for centering content *inside* this wrap */
   justify-content: center;
-}
-
-ul.pieces {
-  list-style-type: none;
-  text-align: left;
-}
-
-#pdf-container {
-  margin: 0px;
-  max-width: 300px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-  justify-content: center;
-}
-
-
-.pdf-card {
-  display: flex;
-  flex-direction: column;
   align-items: center;
-  width: 200px;
-  padding: 15px;
-  border: 1px solid #ccc;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  background: #fff;
+  background-color: red;
+  padding: 5px 0;
+  /* Add back padding if needed for internal content */
+  /*box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);*/
+  /* Keep consistent shadow */
+  /*border-top-left-radius: 10px;*/
+  /* Keep consistent border-radius */
+  /*border-top-right-radius: 10px;*/
 }
 
-canvas {
-  width: 100%;
-  height: auto;
-  border: 1px solid #ccc;
+.albumsSection {
+  width: 300px;
+  margin: 0 auto;
 }
 
-/*.text-preview {
-  font-size: 14px;
-  color: #555;
-  margin-top: 10px;
-  text-align: center;
-}*/
-
-/*Music*/
-/*h3 {
-  text-align: right;
-  margin-right: .5in;
-  color: midnightblue
-}*/
-
-/*h3 {
-  text-align: center;
-  font-family: Arial, Helvetica, sans-serif;
-  color: black;
-}*/
+.album {
+  margin-bottom: 40px;
+}
 
 .playlist {
   list-style-type: none;
@@ -193,12 +173,9 @@ canvas {
   cursor: pointer;
 }
 
-.playlist li:hover {
-  color: pink
-}
-
+.playlist li:hover,
 .highlighted {
-  color: firebrick;
+  color: pink
 }
 
 /*

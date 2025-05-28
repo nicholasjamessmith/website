@@ -4,87 +4,67 @@
 <meta charset="utf-8">
 
 <head>
-  <title>Music2 - Nicholas James Smith</title>
+  <title>Music - Nicholas James Smith</title>
   <link rel="stylesheet" href="styles.css">
-  <style>
-    /*#playlist {
-      list-style: none;
-    }
-
-    #playlist li a {
-      color: midnightblue;
-      font-family: sans-serif;
-      text-decoration: none;
-    }
-
-    #playlist .current-song a {
-      color: firebrick;
-    }*/
-  </style>
 </head>
 
 <body>
-  <center>
-    <h1>Discography</h1>
+  <!--<center>-->
+  <h1>Discography</h1>
 
-    <div class="myList">
-      <h2>
-        <ul class="menu">
-          <li><a href="music.html">Music</a></li>
-          <li><a href="writing.html">Writing</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="index.html">Home</a></li>
-        </ul>
-      </h2>
-    </div>
+  <div class="myList">
+    <h2>
+      <ul class="menu">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="writing.html">Writing</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </h2>
+  </div>
 
+  <div class="audioPlayerWrap">
     <div class="player-controls">
       <audio id="audioPlayer" controls></audio>
     </div>
+  </div>
 
-    <!--Start playlist feature-->
-    <!--Create audio player element-->
-    <!--Create unordered list with id of "playlist"-->
 
-    <div class="albums-section">
-
-      <div class="album" data-album-id="iHeartbreakNewYork">
-        <img class="album-art" src="assets/images/iheartbreakny_copy.png" alt="I Heartbreak New York" width=300
-          height=300>
-        <h2>I Heartbreak New York</h2>
-        <!--<div class="playlistWrap">-->
-        <ul class="playlist">
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/in_your_car_master.wav">1. In Your Car</li>
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/i_cant_hide_master.wav">2. I Can't Hide</li>
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/all_ive_got_master.wav">3. All I've Got</li>
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/free_from_harm_master.wav">5. Free From Harm
-          </li>
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/between_us_master.wav">6. Between Us</li>
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/home_master.wav">7. Home</a></li>
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/cove_hollow_road_master.wav">8. Cove Hollow
-            Road</li>
-          <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/privacy_of_romance_master.wav">9. The Privacy
-            of Romance
-          </li>
-        </ul>
-      </div>
-
-      <div class="album" data-album-id="theColorsOnMySkin">
-        <img src="assets/images/colorsonmyskinart.png" alt="I Heartbreak New York" width=300 height=300>
-        <h2>The Colors On My Skin</h2>
-        <ul class="playlist">
-          <li data-src="assets/audio/thecolorsonmyskin/TheColorsOnMySkin.wav">1. The Colors On My Skin</a></li>
-          <li data-src="assets/audio/thecolorsonmyskin/AnotherSimpleLoveSong.wav">2. Another Simple Love Song</a></li>
-          <li data-src="assets/audio/thecolorsonmyskin/TimePassesBy.wav">3. Time Passes By</a></li>
-          <li data-src="assets/audio/thecolorsonmyskin/ComeOnBirgette.wav">4. Come On Birgette</li>
-          <li data-src="assets/audio/thecolorsonmyskin/LastChristmasWish.wav">5. Last Christmas Wish</li>
-          <li data-src="assets/audio/thecolorsonmyskin/WhoHasMyHeart.wav">6. Who Has My Heart?</li>
-          </li>
-        </ul>
-      </div>
-
+  <div class="albumsSection">
+    <div class="album" data-album-id="iHeartbreakNewYork">
+      <img class="album-art" src="assets/images/iheartbreakny_copy.png" alt="I Heartbreak New York" width=300
+        height=300>
+      <h2>I Heartbreak New York</h2>
+      <ul class="playlist">
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/in_your_car_master.wav">1. In Your Car</li>
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/i_cant_hide_master.wav">2. I Can't Hide</li>
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/all_ive_got_master.wav">3. All I've Got</li>
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/free_from_harm_master.wav">5. Free From Harm
+        </li>
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/between_us_master.wav">6. Between Us</li>
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/home_master.wav">7. Home</a></li>
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/cove_hollow_road_master.wav">8. Cove Hollow
+          Road</li>
+        <li data-src="assets/audio/iheartbreaknewyork/wav_masters_copy/privacy_of_romance_master.wav">9. The Privacy
+          of Romance
+        </li>
+      </ul>
     </div>
-    <script src="audio-player.js"></script>
 
-  </center>
+    <div class="album" data-album-id="theColorsOnMySkin">
+      <img src="assets/images/colorsonmyskinart.png" alt="I Heartbreak New York" width=300 height=300>
+      <h2>The Colors On My Skin</h2>
+      <ul class="playlist">
+        <li data-src="assets/audio/thecolorsonmyskin/TheColorsOnMySkin.wav">1. The Colors On My Skin</a></li>
+        <li data-src="assets/audio/thecolorsonmyskin/AnotherSimpleLoveSong.wav">2. Another Simple Love Song</a></li>
+        <li data-src="assets/audio/thecolorsonmyskin/TimePassesBy.wav">3. Time Passes By</a></li>
+        <li data-src="assets/audio/thecolorsonmyskin/ComeOnBirgette.wav">4. Come On Birgette</li>
+        <li data-src="assets/audio/thecolorsonmyskin/LastChristmasWish.wav">5. Last Christmas Wish</li>
+        <li data-src="assets/audio/thecolorsonmyskin/WhoHasMyHeart.wav">6. Who Has My Heart?</li>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+  <script src="audio-player.js"></script>
 </body>
